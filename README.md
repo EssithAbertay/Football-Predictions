@@ -1,6 +1,7 @@
 # Football Predictions
 
 **Technologies:** Python | Flask | SQLite | SQLAlchemy | Bootstrap
+
 **Project Status:** Still in Development!
 
 ## **Introduction**
