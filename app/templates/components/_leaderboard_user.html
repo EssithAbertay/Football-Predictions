@@ -13,7 +13,7 @@
             <div class="col fs-5 p-0 text-start text-truncate">
                 <img class="border border-secondary rounded" src="{{ user.avatar(48) }}" alt="User Avatar" style="width: 36px; height: 36px;">
                 
-                <div style="width: 10px; height:20px; background-color: {{user.colour}}"></div>
+                <!--<div style="width: 10px; height:20px; background-color: {{user.colour}}"></div>-->
                 
                 <a href="{{ url_for('user', username=user.username) }}"> {{user.display_name}}</a>
             </div>

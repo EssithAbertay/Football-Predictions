@@ -65,7 +65,7 @@
                     {% endif%}
 
                     {% for prediction in user.getMatchdayPredictions(x) %}   
-                    {{prediction.match.status}}
+                   
                         {% if prediction.match.status == "complete" or current_user.id == user.id %}
                         {% include 'components/_prediction.html'%}   
                         {% else %}    

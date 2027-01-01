@@ -75,6 +75,8 @@ def index(matchday=None):
     matchdayPointsEarned = []
 
     for user in users:
+        if(user.getMatchdayPoints(matchday) == 0):
+            continue
         matchdayPointsEarned.append([user.display_name, user.getMatchdayPoints(matchday), user.colour])
 
     matchdayPointsEarned.sort(key=lambda x: x[1], reverse=True)
