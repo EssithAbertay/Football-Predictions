@@ -1,3 +1,4 @@
+
 # Football Predictions
 
 **Technologies:** Python | Flask | SQLite | SQLAlchemy | Bootstrap
@@ -29,11 +30,24 @@ Within the predictions model the user that made the prediction, the predicted sc
 Finally the Teams model contains basic information about each team, their name, short version of the name, and the logo filename.
 
 ### Site Pages
-- Index
-- Leaderboard
-- Matches
-- Profiles
-- FAQ
+### Index
+<img width="830" height="620" alt="Screenshot 2027-01-01 125302" src="https://github.com/user-attachments/assets/02de4e1c-c0e7-4ee5-b61e-01f0d895b0ae" />
+
+###  Leaderboard
+<img width="799" height="491" alt="Screenshot 2027-01-01 125327" src="https://github.com/user-attachments/assets/028b13ce-d52b-4610-a619-d96c5fb0ab21" />
+
+
+### Matches
+<img width="811" height="626" alt="Screenshot 2027-01-01 125555" src="https://github.com/user-attachments/assets/ca561439-b236-43d0-8372-fd0976279402" />
+
+
+### Profiles
+<img width="820" height="584" alt="Screenshot 2027-01-01 125348" src="https://github.com/user-attachments/assets/b573a2cc-c8f6-42ce-a7a7-a05969ca72f5" />
+
+
+### FAQ
+<img width="803" height="427" alt="Screenshot 2027-01-01 125649" src="https://github.com/user-attachments/assets/eefeaf95-cfa5-47cd-9f1e-caec3478ae60" />
+
 
 ### User Functions
 - Account registration + Logins
