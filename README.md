@@ -36,14 +36,11 @@ Finally the Teams model contains basic information about each team, their name, 
 ###  Leaderboard
 <img width="799" height="491" alt="Screenshot 2027-01-01 125327" src="https://github.com/user-attachments/assets/028b13ce-d52b-4610-a619-d96c5fb0ab21" />
 
-
 ### Matches
 <img width="811" height="626" alt="Screenshot 2027-01-01 125555" src="https://github.com/user-attachments/assets/ca561439-b236-43d0-8372-fd0976279402" />
 
-
 ### Profiles
 <img width="820" height="584" alt="Screenshot 2027-01-01 125348" src="https://github.com/user-attachments/assets/b573a2cc-c8f6-42ce-a7a7-a05969ca72f5" />
-
 
 ### FAQ
 <img width="803" height="427" alt="Screenshot 2027-01-01 125649" src="https://github.com/user-attachments/assets/eefeaf95-cfa5-47cd-9f1e-caec3478ae60" />
